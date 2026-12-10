@@ -1,0 +1,11 @@
+{
+  "server_host": "vpn-a.example.com",
+  "server_port": 910,
+  "start": 100,
+  "count": 3,
+  "subnet_prefix": "10.10.71",
+  "pki_dir": "/opt/vpn-a/pki",
+  "staticclients_dir": "/opt/vpn-a/staticclients",
+  "output_dir": "./generated",
+  "tls_crypt_key": "tc.key"
+}
